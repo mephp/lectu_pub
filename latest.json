@@ -1,63 +1,62 @@
 {
-  "version": "0.1.3",
-  "notes": "Lectu v0.1.3",
-  "pub_date": "2026-11-22T09:51:21Z",
+  "version": "0.2.0",
+  "notes": "Lectu v0.2.0",
+  "pub_date": "2026-11-28T19:35:14Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-win-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQysrN0w1WmpVSzU5dTNMTXFOR0hOellGaENqZXZNamNwaTdiOW9rK1RLOSs5VWlFTVgzNHVycDZtQ1VFQVhNSGsyMHVaWFdXemRQa0gzL0Z3c2JaTlZZS0VGYmlYWnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQxMDgwCWZpbGU6TGVjdHUtMC4xLjMtd2luLXg2NC5leGUKdURJdWtIUUMzTjcwMStZbnJFTW1wdU50Z3g3eUJvQ21uVFNVMFFSbkEwZ05QM29ZRjJYbmdpeTFtbVRrSlhCb0kzUHJRZStuWnNrODM5ZnJLYk9HQkE9PQo="
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-x64.exe"
     },
     "windows-aarch64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-win-arm64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQysrN0w1WmpVSzZrd1BIbUsyUjJSS3IrUlhuaVdiZWRZY2ZWRUhpT1dYY0FxWTFkelM4V3JONUwyOTdyUWRmczRBa3BtN3VxWE5mQ29mLy9ha3hyb2FpZnRzU2V0TEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQxMDc5CWZpbGU6TGVjdHUtMC4xLjMtd2luLWFybTY0LmV4ZQo1Z3JuNDFEVUxTOEdrdk1weTZrWkdhcVUrcnpIY043N3V2LzU4T0NsOHVBRjc5b0twK25uRTRNaGtKZUJaVUs5U0UzQkpQTGVaelhQN1ozcWhmWTZEdz09Cg=="
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-arm64.exe"
     },
     "darwin-aarch64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-mac-arm64.dmg",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQysrN0w1WmpVS3l5RFFrNnF4MDNWVm15QVY2Ym56WGNNRXpNVnJPTEx0SXRsRTljVW5xd2dxV2xhbjdnVmxLYUxZLzdjRU9UeWw0ZDZMWlB5RmtzRHR0ZjRBVDUwOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQxMDc3CWZpbGU6TGVjdHUtMC4xLjMtbWFjLWFybTY0LmRtZwpoNE1DUmIzUURtRXRjNWQ4N01QdmNRQTdaVkZBMGlYOGRkMHdGaytXZzZ1VUJRWnRPVG0yL0QwRkF3Zk9xNEE4ejRxSE5YSGpvQkRKa0dpL042bFBDQT09Cg=="
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-mac-arm64.dmg"
     },
     "darwin-x86_64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-mac-x64.dmg",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQysrN0w1WmpVSzNPdEZNM2s2RzFDV0QyQ3gxdzV4Q1FMZjcxV2NzdmZTZkpHQ0E4Si9renFrYnJaV0s0QTVZRHhyb0xua2VDM0Y5eXI2Nnh5aSs2dStjYXdQMkpENndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQxMDc4CWZpbGU6TGVjdHUtMC4xLjMtbWFjLXg2NC5kbWcKY2JYSXdZMTNsdkxJSzZEV1FYWXNyWDBYcG1UT3FOV0dEV0gzcUtEMEIwSCt1QWhST0JiZUozdFFSYy9uUTlKOUpIMXBZRWlNU1haeFBPNEJBclY5Q0E9PQo="
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-mac-x64.dmg"
     },
     "linux-x86_64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQysrN0w1WmpVSzlxR2FMbTIxNDRhdndyS3d4cjZkdDd3T2h1djBrL0FWa3ZuMXhTdnEvVk03Rk44THdrZGV6VVdKK0RzM1E2M1lKdG1uUENnTlNQRi9iaE03VnNESEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQxMDc2CWZpbGU6TGVjdHUtMC4xLjMtbGludXgteDY0LkFwcEltYWdlCk16M3RxbkFtOXB5WXRoZVdkWXZJeExrbVN3L05mUGhob25pQVBlLzNRd3QxZVNkWEoyVVF0UTJDQjdScVdlWXY5aENBczBFSVd5MnBhRkMxUmtUd0RBPT0K"
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-linux-x64.AppImage"
     },
     "linux-arm64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-linux-arm64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQysrN0w1WmpVSy9LOU1iRis0OUFRVmx5QldXV3FhM2xlMTNNNGhYcGhIL1lONjFXWWxaL3NROVltSVRlOUVkKzMrV3oyamE5cDdZRm9qd2RwU0F5eDFpSUYzNUUyeFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQxMDc2CWZpbGU6TGVjdHUtMC4xLjMtbGludXgtYXJtNjQuZGViCkhtcDdBU0ZSM0FiTzRBbVAzaUZGZWF4aG40bTBYcEZuRXBlUWkzbWhqd3I3ei9aWnNNOHpLUVJ1MDdNQ2QxcVdhd2I2anRwNEJnZ0RsZmpQVnlGQ0JRPT0K"
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-linux-arm64.deb"
     }
   },
   "files": [
     {
-      "name": "Lectu-0.1.3-linux-arm64.deb",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-linux-arm64.deb",
-      "size": 7092938
+      "name": "Lectu-0.2.0-linux-arm64.deb",
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-linux-arm64.deb",
+      "size": 26720202
     },
     {
-      "name": "Lectu-0.1.3-linux-x64.AppImage",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-linux-x64.AppImage",
-      "size": 85748216
+      "name": "Lectu-0.2.0-linux-x64.AppImage",
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-linux-x64.AppImage",
+      "size": 90630648
     },
     {
-      "name": "Lectu-0.1.3-mac-arm64.dmg",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-mac-arm64.dmg",
-      "size": 8413150
+      "name": "Lectu-0.2.0-mac-arm64.dmg",
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-mac-arm64.dmg",
+      "size": 26381734
     },
     {
-      "name": "Lectu-0.1.3-mac-x64.dmg",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-mac-x64.dmg",
-      "size": 8656447
+      "name": "Lectu-0.2.0-mac-x64.dmg",
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-mac-x64.dmg",
+      "size": 28123886
     },
     {
-      "name": "Lectu-0.1.3-win-arm64.exe",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-win-arm64.exe",
-      "size": 6463707
+      "name": "Lectu-0.2.0-win-arm64.exe",
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-arm64.exe",
+      "size": 22274225
     },
     {
-      "name": "Lectu-0.1.3-win-x64.exe",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.1.3/Lectu-0.1.3-win-x64.exe",
-      "size": 6640207
+      "name": "Lectu-0.2.0-win-x64.exe",
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-x64.exe",
+      "size": 23172225
+    },
+    {
+      "name": "Lectu-0.2.0-win-x64.zip",
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-x64.zip",
+      "size": 22810592
     }
   ]
 }
