@@ -1,62 +1,31 @@
 {
-  "version": "0.2.0",
-  "notes": "Lectu v0.2.0",
-  "pub_date": "2026-11-28T19:35:14Z",
+  "version": "0.2.1",
+  "notes": "Lectu v0.2.1",
+  "pub_date": "2026-12-02T00:59:53Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-x64.exe"
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.1/Lectu-0.2.1-win-x64.exe",
+      "description": "Windows x64 (Intel / AMD)"
     },
     "windows-aarch64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-arm64.exe"
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.1/Lectu-0.2.1-win-arm64.exe",
+      "description": "Windows ARM64"
     },
     "darwin-aarch64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-mac-arm64.dmg"
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.1/Lectu-0.2.1-mac-arm64.dmg",
+      "description": "macOS Apple Silicon"
     },
     "darwin-x86_64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-mac-x64.dmg"
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.1/Lectu-0.2.1-mac-x64.dmg",
+      "description": "macOS Intel"
     },
     "linux-x86_64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-linux-x64.AppImage"
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.1/Lectu-0.2.1-linux-x64.AppImage",
+      "description": "Linux x64 (Intel / AMD)"
     },
-    "linux-arm64": {
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-linux-arm64.deb"
+    "linux-aarch64": {
+      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.1/Lectu-0.2.1-linux-arm64.deb",
+      "description": "Linux ARM64"
     }
-  },
-  "files": [
-    {
-      "name": "Lectu-0.2.0-linux-arm64.deb",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-linux-arm64.deb",
-      "size": 26720202
-    },
-    {
-      "name": "Lectu-0.2.0-linux-x64.AppImage",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-linux-x64.AppImage",
-      "size": 90630648
-    },
-    {
-      "name": "Lectu-0.2.0-mac-arm64.dmg",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-mac-arm64.dmg",
-      "size": 26381734
-    },
-    {
-      "name": "Lectu-0.2.0-mac-x64.dmg",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-mac-x64.dmg",
-      "size": 28123886
-    },
-    {
-      "name": "Lectu-0.2.0-win-arm64.exe",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-arm64.exe",
-      "size": 22274225
-    },
-    {
-      "name": "Lectu-0.2.0-win-x64.exe",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-x64.exe",
-      "size": 23172225
-    },
-    {
-      "name": "Lectu-0.2.0-win-x64.zip",
-      "url": "https://raw.githubusercontent.com/mephp/lectu_pub/main/v0.2.0/Lectu-0.2.0-win-x64.zip",
-      "size": 22810592
-    }
-  ]
+  }
 }
